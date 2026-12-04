@@ -1,0 +1,40 @@
+{
+  "best_model": "HistGradientBoosting",
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "validation": {
+    "LinearRegression": {
+      "MAE": 0.47600894561444657,
+      "RMSE": 0.6356034502639382,
+      "R2": 0.5722768283230006
+    },
+    "Ridge": {
+      "MAE": 0.47600635332290264,
+      "RMSE": 0.6356131255397383,
+      "R2": 0.5722638064580388
+    },
+    "RandomForest": {
+      "MAE": 0.3106708442483882,
+      "RMSE": 0.4610813215034367,
+      "R2": 0.7749156265938659
+    },
+    "HistGradientBoosting": {
+      "MAE": 0.29525288716811643,
+      "RMSE": 0.4297669007300269,
+      "R2": 0.8044507226115662
+    }
+  },
+  "test": {
+    "MAE": 0.29754637600589245,
+    "RMSE": 0.4422788509559468,
+    "R2": 0.7923819563733938
+  }
+}
